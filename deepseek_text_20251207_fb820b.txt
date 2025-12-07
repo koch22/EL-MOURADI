@@ -1,0 +1,27 @@
+elmouradi-optimise/
+│
+├── index.html                    # Page d'accueil principale
+├── hotel-sousse.html            # Exemple de page hôtel
+├── style.css                    # Styles principaux
+├── script.js                    # JavaScript interactif
+├── robots.txt                   # Configuration SEO
+├── sitemap.xml                  # Sitemap XML
+│
+├── images/                      # Dossier images optimisées
+│   ├── hero/
+│   │   ├── accueil-hero-1200x600.webp
+│   │   └── accueil-hero-mobile-800x1000.webp
+│   ├── hotels/
+│   │   ├── el-mouradi-sousse-exterieur-1200x800.webp
+│   │   ├── el-mouradi-sousse-chambre-1200x800.webp
+│   │   └── el-mouradi-sousse-piscine-1200x800.webp
+│   ├── icons/
+│   │   ├── securite-paiement.svg
+│   │   └── best-price-garantee.svg
+│   └── logos/
+│       ├── logo-el-mouradi.svg
+│       └── tripadvisor-rating.svg
+│
+└── assets/                      # Assets supplémentaires
+    ├── fonts/                   # Polices optimisées
+    └── videos/                  # Vidéos compressées

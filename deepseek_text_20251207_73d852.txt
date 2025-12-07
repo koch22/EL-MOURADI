@@ -1,0 +1,9 @@
+el-mouradi-sousse-chambre-deluxe-mer-1200x800.webp
+│         │      │       │         │    │     │
+│         │      │       │         │    │     └── Dimensions
+│         │      │       │         │    └── Format WebP
+│         │      │       │         └── Description SEO
+│         │      │       └── Type de chambre
+│         │      └── Destination
+│         └── Marque
+└── Mot-clé principal

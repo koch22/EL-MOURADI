@@ -1,0 +1,23 @@
+# Robots.txt optimisé pour SEO
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /cgi-bin/
+
+Sitemap: https://www.elmouradi.com/sitemap.xml
+
+# Crawl delay pour éviter la surcharge
+Crawl-delay: 1
+
+# Googlebot spécifique
+User-agent: Googlebot
+Allow: /
+Disallow: /checkout/
+Disallow: /cart/
+
+# Bingbot
+User-agent: bingbot
+Allow: /
+Crawl-delay: 2
